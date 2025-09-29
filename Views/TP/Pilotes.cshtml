@@ -1,0 +1,21 @@
+﻿@model IEnumerable<GestionVol.Models.Pilote>
+
+    <h2>Liste des Pilotes</h2>
+    <table>
+        <thead>
+            <tr><th>ID</th><th>Nom</th><th>Téléphone</th><th>Ville</th><th>Salaire</th><th>Code Postal</th></tr>
+        </thead>
+        <tbody>
+            @foreach(var pilote in Model)
+    {
+            <tr>
+                <td>@pilote.Id</td>
+                <td>@pilote.Nom</td>
+                <td>@pilote.Tel</td>
+                <td>@pilote.Ville</td>
+                <td>@pilote.Salaire</td>
+                <td>@pilote.CodePostal</td>
+            </tr>
+    }
+        </tbody>
+    </table>

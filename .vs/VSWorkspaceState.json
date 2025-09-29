@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Controllers",
+    "\\Data",
+    "\\Models",
+    "\\ViewModels",
+    "\\Views",
+    "\\Views\\Shared",
+    "\\Views\\TP",
+    "\\wwwroot"
+  ],
+  "SelectedNode": "\\ViewModels\\CodePostalVilleViewModel.cs",
+  "PreviewInSolutionExplorer": false
+}
